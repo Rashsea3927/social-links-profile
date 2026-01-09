@@ -1,46 +1,42 @@
-# Astro Starter Kit: Basics
+# Frontend Mentor - Social Links Profile solution
 
-```sh
-npm create astro@latest -- --template basics
-```
+## 目次
 
-> 🧑‍🚀 **Seasoned astronaut?** Delete this file. Have fun!
+- [Overview](#overview)
+  - [Screenshot](#screenshot)
+  - [Links](#links)
+- [My process](#my-process)
+  - [Built with](#built-with)
+  - [What I learned](#what-i-learned)
+  - [Useful resources](#useful-resources)
+- [Author](#author)
 
-## 🚀 Project Structure
+## Overview
 
-Inside of your Astro project, you'll see the following folders and files:
+### Screenshot
 
-```text
-/
-├── public/
-│   └── favicon.svg
-├── src
-│   ├── assets
-│   │   └── astro.svg
-│   ├── components
-│   │   └── Welcome.astro
-│   ├── layouts
-│   │   └── Layout.astro
-│   └── pages
-│       └── index.astro
-└── package.json
-```
+![](./screenshot.png)
 
-To learn more about the folder structure of an Astro project, refer to [our guide on project structure](https://docs.astro.build/en/basics/project-structure/).
+### Links
 
-## 🧞 Commands
+- Solution URL: [Here](https://www.frontendmentor.io/solutions/social-links-profile-with-astro-and-tailwind-css-y5Mw7IVBQ2)
+- Live Site URL: [Here](https://fem-social-links-profile-work.netlify.app/)
 
-All commands are run from the root of the project, from a terminal:
+## My process
 
-| Command                   | Action                                           |
-| :------------------------ | :----------------------------------------------- |
-| `npm install`             | Installs dependencies                            |
-| `npm run dev`             | Starts local dev server at `localhost:4321`      |
-| `npm run build`           | Build your production site to `./dist/`          |
-| `npm run preview`         | Preview your build locally, before deploying     |
-| `npm run astro ...`       | Run CLI commands like `astro add`, `astro check` |
-| `npm run astro -- --help` | Get help using the Astro CLI                     |
+### Built with
 
-## 👀 Want to learn more?
+- Astro
+- Tailwind CSS
 
-Feel free to check [our documentation](https://docs.astro.build) or jump into our [Discord server](https://astro.build/chat).
+### What I learned
+
+AstroでPropsを使用する方法について学べました。
+
+### Useful resources
+
+- [AstroでPropsを使用する](hhttps://docs.astro.build/ja/basics/astro-components/)
+
+## Author
+
+- Frontend Mentor - [@Rashsea3927](https://www.frontendmentor.io/profile/Rashsea3927)
